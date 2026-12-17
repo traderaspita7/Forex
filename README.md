@@ -1,0 +1,2 @@
+# Forex
+Calculadora de lotes 
